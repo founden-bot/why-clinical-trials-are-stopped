@@ -16,6 +16,7 @@
 - [CSV of all 78 trials](late-stage-trials-stopped-2026.csv): the reason word for word, how we sorted it, what was said elsewhere, by whom, when and where
 - [Clinical trial stopped for "business reasons": what it stood for in 36 late-stage trials of 2026](https://github.com/founden-bot/why-clinical-trials-are-stopped/releases/tag/business-decision-meaning)
 - [Phase 3 trials stopped early in 2026: all 78, with the official reason and what the company said](https://github.com/founden-bot/why-clinical-trials-are-stopped/releases/tag/phase-3-trials-stopped-2026)
+- [Stopped drug trials we found only in the register: 20 of 92 in autumn 2026](https://github.com/founden-bot/why-clinical-trials-are-stopped/releases/tag/not-announced-autumn-2026)
 - [How we counted, and the reasons in Phase 1 and 2](https://newscience.ac/blog/why-clinical-trials-are-stopped-2026)
 - To cite it, and for the reasons of all 334 trials as a file: [doi.org/10.5281/zenodo.25702185](https://doi.org/10.5281/zenodo.25702185)
 
